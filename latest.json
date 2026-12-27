@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7.0",
-  "tagName": "v1.7.0",
-  "releaseNotes": "- Actualizaciones automáticas dentro de la app (detección periódica, descarga automática por Wi-Fi, verificación SHA-256 e instalación en 1 toque).\n- Respaldo privado en la nube (Firebase Auth + Firestore) con cifrado AES-256-GCM opcional y botón para compartir respaldo local.\n- Deudas por conceptos múltiples con fechas individuales, recordatorios y abonos parciales.\n- Rediseño visual y jerárquico de las tarjetas en Mis cuentas y Resumen.\n- Tasas automáticas de bolívares (BCV Oficial, Euro BCV y Paralelo) cada 2 horas.\n- Corrección contable de Binance en vivo para evitar doble descuento en cuentas locales (repara balances automáticamente al actualizar).",
-  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v1.7.0-release.apk",
-  "apkFileName": "bolsillo-v1.7.0-release.apk",
-  "apkSizeBytes": 4393918,
-  "sha256": "99dfca95b352669732908e3439465e4f58068ff820c39cd3b8c01b3db5612d12",
-  "publishedAt": "2026-12-26T16:26:56Z"
+  "versionCode": 13,
+  "versionName": "2.0.0",
+  "tagName": "v2.0.0",
+  "releaseNotes": "- feat(v2.0.0): modularización, tags/PDF/flujo, lector bancario, widget, backup E2E auto y release CI",
+  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.0.0-release.apk",
+  "apkFileName": "bolsillo-v2.0.0-release.apk",
+  "apkSizeBytes": 4489643,
+  "sha256": "7c45da391547a961dab8115024886e0e9e4a5166a5aefde38e3b1943f90a6c3c",
+  "publishedAt": "2026-12-27T23:41:08Z"
 }
