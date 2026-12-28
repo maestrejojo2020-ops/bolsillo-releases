@@ -1,11 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "2.0.0",
-  "tagName": "v2.0.0",
-  "releaseNotes": "- feat(v2.0.0): modularización, tags/PDF/flujo, lector bancario, widget, backup E2E auto y release CI",
-  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.0.0-release.apk",
-  "apkFileName": "bolsillo-v2.0.0-release.apk",
-  "apkSizeBytes": 4489643,
-  "sha256": "7c45da391547a961dab8115024886e0e9e4a5166a5aefde38e3b1943f90a6c3c",
-  "publishedAt": "2026-12-27T23:41:08Z"
+  "versionCode": 14,
+  "versionName": "2.0.1",
+  "tagName": "v2.0.1",
+  "releaseNotes": "- Corrección de compatibilidad con Google Play Protect: se eliminó el servicio de escucha de notificaciones (BIND_NOTIFICATION_LISTENER_SERVICE) que bloqueaba la instalación directa de APKs.\n- El lector local de comprobantes venezolanos y Pago Móvil sigue funcionando 100% vía Compartir → Bolsillo y Pegar comprobante (sin permisos invasivos).\n- Incluye todas las novedades de v2.0.0: firma de release permanente, respaldo automático E2E con Android Keystore, widget de pantalla de inicio, etiquetas #tags, reporte mensual PDF y flujo de caja a 30 días.\n- Migración única desde v1.7.0: respalda tus datos, desinstala v1.7.0 e instala v2.0.1; las actualizaciones futuras se instalarán en 1 toque.",
+  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.0.1-release.apk",
+  "apkFileName": "bolsillo-v2.0.1-release.apk",
+  "apkSizeBytes": 4489095,
+  "sha256": "e45ce5b3dda06a74c12efdc72124e835745fb8c3d78ae879443d3e3628a7cb49",
+  "publishedAt": "2026-12-28T01:19:41Z"
 }

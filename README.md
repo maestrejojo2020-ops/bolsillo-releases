@@ -2,11 +2,11 @@
 
 Repositorio público exclusivo para la distribución de APKs y comprobación automática de actualizaciones de **Bolsillo** para Android (el código fuente permanece privado).
 
-## Última versión: Bolsillo v2.0.0 (build 13)
-- **Descarga directa (R8, 4.28 MB):** [bolsillo-v2.0.0-release.apk](https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.0.0-release.apk)
-- **SHA-256:** `7c45da391547a961dab8115024886e0e9e4a5166a5aefde38e3b1943f90a6c3c`
-- **Tamaño:** `4489643` bytes
-- **Publicado:** `2026-12-27T23:41:08Z`
+## Última versión: Bolsillo v2.0.1 (build 14)
+- **Descarga directa (R8, 4.28 MB):** [bolsillo-v2.0.1-release.apk](https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.0.1-release.apk)
+- **SHA-256:** `e45ce5b3dda06a74c12efdc72124e835745fb8c3d78ae879443d3e3628a7cb49`
+- **Tamaño:** `4489095` bytes
+- **Publicado:** `2026-12-28T01:19:41Z`
 
 ## Formato de `latest.json`
 
