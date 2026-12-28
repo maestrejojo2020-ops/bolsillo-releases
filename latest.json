@@ -1,11 +1,11 @@
 {
-  "versionCode": 15,
-  "versionName": "2.1.0",
-  "tagName": "v2.1.0",
-  "releaseNotes": "- Pagos recurrentes automáticos en modo híbrido: ahora puedes asociar un pago recurrente a «Binance (Tarjeta / saldo externo)» sin descontar de tus cuentas locales.\n- Detección automática en Binance: registra al instante si detecta una salida en Binance Pay (±2 días, ±3%) o una caída equivalente en tu billetera de Fondos (±1 día) para cobros de Binance Card.\n- Respaldo inteligente por fecha: en modo híbrido espera hasta las 20:00 del día de cobro y, si aún no se detectó en Binance, lo registra automáticamente (con aviso en notificación y sin duplicados).\n- Nuevas etiquetas «Auto» y «Auto · Binance» en Planificación, migración Room v7 → v8 y respaldo JSON v7.\n- Actualizable en 1 toque directamente desde Bolsillo v2.0.1 (misma firma permanente y compatible con Google Play Protect).",
-  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.1.0-release.apk",
-  "apkFileName": "bolsillo-v2.1.0-release.apk",
+  "versionCode": 16,
+  "versionName": "2.2.0",
+  "tagName": "v2.2.0",
+  "releaseNotes": "- Precisión contable: Binance P2P y metas de ahorro ahora se registran como transferencias sin inflar ingresos ni gastos del mes; tope al sobrepago en deudas sin sub-conceptos y opción de pagar/cobrar deudas desde Binance en vivo.\n- Conciliación rápida de cuentas: nuevo botón «Ajustar» en cada cuenta para cuadrar el saldo real generando un movimiento #ajuste con vista previa de la diferencia.\n- Correcciones: carga del snapshot de Binance en el widget al iniciar en frío, exclusión de pagos recurrentes de Binance en la proyección 30d cuando Binance no se incluye y soporte proactivo para P2P Funds Wallet de Binance.\n- Limpieza y simplificación: eliminación del importador CSV de Binance y código muerto, Ajustes unificados en 6 tarjetas (Monedas y tasas, Seguridad y recordatorios, Respaldo Nube/Local sin CSV duplicado) y ayuda de comprobantes junto a «Pegar comprobante».\n- Arquitectura: modularización interna de FinanceRepository, DashboardScreen y BinanceScreen sin cambiar el comportamiento.",
+  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.2.0-release.apk",
+  "apkFileName": "bolsillo-v2.2.0-release.apk",
   "apkSizeBytes": 4505479,
-  "sha256": "d3aaefc59dce7b19e426ed3346a06f9b5fcdccf15e4b5f16e1d2c2c1245bdcb4",
-  "publishedAt": "2026-12-28T02:17:58Z"
+  "sha256": "386155e2e924b2f391dcead98bb82bbd537dbff6973403e9e3c1606735a33789",
+  "publishedAt": "2026-12-28T23:44:30Z"
 }
