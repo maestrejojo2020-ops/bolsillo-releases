@@ -1,11 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "2.0.1",
-  "tagName": "v2.0.1",
-  "releaseNotes": "- Corrección de compatibilidad con Google Play Protect: se eliminó el servicio de escucha de notificaciones (BIND_NOTIFICATION_LISTENER_SERVICE) que bloqueaba la instalación directa de APKs.\n- El lector local de comprobantes venezolanos y Pago Móvil sigue funcionando 100% vía Compartir → Bolsillo y Pegar comprobante (sin permisos invasivos).\n- Incluye todas las novedades de v2.0.0: firma de release permanente, respaldo automático E2E con Android Keystore, widget de pantalla de inicio, etiquetas #tags, reporte mensual PDF y flujo de caja a 30 días.\n- Migración única desde v1.7.0: respalda tus datos, desinstala v1.7.0 e instala v2.0.1; las actualizaciones futuras se instalarán en 1 toque.",
-  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.0.1-release.apk",
-  "apkFileName": "bolsillo-v2.0.1-release.apk",
-  "apkSizeBytes": 4489095,
-  "sha256": "e45ce5b3dda06a74c12efdc72124e835745fb8c3d78ae879443d3e3628a7cb49",
-  "publishedAt": "2026-12-28T01:19:41Z"
+  "versionCode": 15,
+  "versionName": "2.1.0",
+  "tagName": "v2.1.0",
+  "releaseNotes": "- Pagos recurrentes automáticos en modo híbrido: ahora puedes asociar un pago recurrente a «Binance (Tarjeta / saldo externo)» sin descontar de tus cuentas locales.\n- Detección automática en Binance: registra al instante si detecta una salida en Binance Pay (±2 días, ±3%) o una caída equivalente en tu billetera de Fondos (±1 día) para cobros de Binance Card.\n- Respaldo inteligente por fecha: en modo híbrido espera hasta las 20:00 del día de cobro y, si aún no se detectó en Binance, lo registra automáticamente (con aviso en notificación y sin duplicados).\n- Nuevas etiquetas «Auto» y «Auto · Binance» en Planificación, migración Room v7 → v8 y respaldo JSON v7.\n- Actualizable en 1 toque directamente desde Bolsillo v2.0.1 (misma firma permanente y compatible con Google Play Protect).",
+  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.1.0-release.apk",
+  "apkFileName": "bolsillo-v2.1.0-release.apk",
+  "apkSizeBytes": 4505479,
+  "sha256": "d3aaefc59dce7b19e426ed3346a06f9b5fcdccf15e4b5f16e1d2c2c1245bdcb4",
+  "publishedAt": "2026-12-28T02:17:58Z"
 }
