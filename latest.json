@@ -1,11 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "2.2.0",
-  "tagName": "v2.2.0",
-  "releaseNotes": "- Precisión contable: Binance P2P y metas de ahorro ahora se registran como transferencias sin inflar ingresos ni gastos del mes; tope al sobrepago en deudas sin sub-conceptos y opción de pagar/cobrar deudas desde Binance en vivo.\n- Conciliación rápida de cuentas: nuevo botón «Ajustar» en cada cuenta para cuadrar el saldo real generando un movimiento #ajuste con vista previa de la diferencia.\n- Correcciones: carga del snapshot de Binance en el widget al iniciar en frío, exclusión de pagos recurrentes de Binance en la proyección 30d cuando Binance no se incluye y soporte proactivo para P2P Funds Wallet de Binance.\n- Limpieza y simplificación: eliminación del importador CSV de Binance y código muerto, Ajustes unificados en 6 tarjetas (Monedas y tasas, Seguridad y recordatorios, Respaldo Nube/Local sin CSV duplicado) y ayuda de comprobantes junto a «Pegar comprobante».\n- Arquitectura: modularización interna de FinanceRepository, DashboardScreen y BinanceScreen sin cambiar el comportamiento.",
-  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.2.0-release.apk",
-  "apkFileName": "bolsillo-v2.2.0-release.apk",
-  "apkSizeBytes": 4505479,
-  "sha256": "386155e2e924b2f391dcead98bb82bbd537dbff6973403e9e3c1606735a33789",
-  "publishedAt": "2026-12-28T23:44:30Z"
+  "versionCode": 17,
+  "versionName": "2.3.0",
+  "tagName": "v2.3.0",
+  "releaseNotes": "- feat(ui): apply 6-pillar layered glass & ambient design system across app (v2.3.0)",
+  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.3.0-release.apk",
+  "apkFileName": "bolsillo-v2.3.0-release.apk",
+  "apkSizeBytes": 4590006,
+  "sha256": "c72c83fdf7f55786acdec57f40ab4f847d353b0a834ac917b1269b7976d76077",
+  "publishedAt": "2026-12-29T01:00:38Z"
 }
