@@ -1,11 +1,11 @@
 {
-  "versionCode": 17,
-  "versionName": "2.3.0",
-  "tagName": "v2.3.0",
-  "releaseNotes": "- feat(ui): apply 6-pillar layered glass & ambient design system across app (v2.3.0)",
-  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.3.0-release.apk",
-  "apkFileName": "bolsillo-v2.3.0-release.apk",
-  "apkSizeBytes": 4590006,
-  "sha256": "c72c83fdf7f55786acdec57f40ab4f847d353b0a834ac917b1269b7976d76077",
-  "publishedAt": "2026-12-29T01:00:38Z"
+  "versionCode": 18,
+  "versionName": "2.3.1",
+  "tagName": "v2.3.1",
+  "releaseNotes": "- feat(binance): allow classifying movements as loans and enable screenshots (v2.3.1)",
+  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.3.1-release.apk",
+  "apkFileName": "bolsillo-v2.3.1-release.apk",
+  "apkSizeBytes": 4606390,
+  "sha256": "208d49f2e6f5ae94cc2a1ca3e4d8d17eff21164c2ae2d0be69cceb272f48f0c4",
+  "publishedAt": "2026-12-29T20:56:22Z"
 }
