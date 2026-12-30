@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0.0",
-  "tagName": "v3.0.0",
-  "releaseNotes": "Resumen de mejoras incluidas en las 4 fases:\n- Fase 1: limpieza de código muerto e imports, terminología unificada, plurales en español, selector de fecha y estados vacíos reutilizables, y modularización de 7 archivos grandes.\n- Fase 2: 5 paletas curadas + Material You + tema personalizado con código compartible (BOLSILLO-THEME:v1), selector ampliado de 32 iconos de categoría y 14 de metas, y nuevo icono de la app en capas Zafiro + celeste.\n- Fase 3: animaciones fluidas finitas (navegación, gráficos, barra inferior, filtros y paneles), encabezados y diálogos estandarizados, barras de progreso animadas y tipografía tabular (.tabular()).\n- Fase 4: widget interactivo adaptable (4x2 y 4x3+) con botón de privacidad, alertas de Binance/vencimientos, 4 accesos rápidos, últimos 3 movimientos y soporte de paletas; consultas concurrentes en BinanceApiService; búsqueda y filtros por estado en el historial de Binance.",
-  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v3.0.0-release.apk",
-  "apkFileName": "bolsillo-v3.0.0-release.apk",
-  "apkSizeBytes": 4712639,
-  "sha256": "74e47ac61b655f4610e7a78fca36cd93e544e0bb9d4b6f9bf4d00e7f6b36810d",
-  "publishedAt": "2026-12-30T14:57:44Z"
+  "versionCode": 22,
+  "versionName": "3.0.1",
+  "tagName": "v3.0.1",
+  "releaseNotes": "- Inicio: tasa 1 USD limpia, mes centrado en balance mensual, tarjetas de cuentas uniformes y punto verde junto a Binance.\n- Pulido visual general: barras de progreso sin punto final, meses cortos de 3 letras, tarjetas de paleta más amplias, filtros avanzados colapsables en Movimientos, filtros interactivos en Deudas y pestaña Fijos sin truncado.\n- Binance: contraste mejorado en encabezado y botones, formato limpio de cantidades e historial con nota de API colapsable.\n- Formulario de movimientos: estilo de vidrio unificado, categorías en 2/3 columnas sin cortes de palabra, selector acorde a la paleta y cuentas sin moneda duplicada.\n- Widget en pantalla de inicio: botones anclados en versión compacta, hasta 5 movimientos recientes con divisores sutiles en versión alta y texto compacto en modo bloqueado.",
+  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v3.0.1-release.apk",
+  "apkFileName": "bolsillo-v3.0.1-release.apk",
+  "apkSizeBytes": 4730271,
+  "sha256": "07d2b4bc5d0d2228e07320f00873a781ad81884f8d7ced2dddc9be365441062a",
+  "publishedAt": "2026-12-30T16:42:34Z"
 }
