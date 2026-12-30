@@ -1,11 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "2.4.0",
-  "tagName": "v2.4.0",
-  "releaseNotes": "- feat(app): connect accounts, analytics, cash flow, loans, goals, and binance flows (v2.4.0)",
-  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.4.0-release.apk",
-  "apkFileName": "bolsillo-v2.4.0-release.apk",
-  "apkSizeBytes": 4622774,
-  "sha256": "6ad9b894cacc8c2501f398d18e489aafc348053dcedd6369e906032239ac6e82",
-  "publishedAt": "2026-12-30T04:13:08Z"
+  "versionCode": 20,
+  "versionName": "2.5.0",
+  "tagName": "v2.5.0",
+  "releaseNotes": "- feat(categories): add 3-layer smart category and tag recommendations with online lookup (v2.5.0)",
+  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v2.5.0-release.apk",
+  "apkFileName": "bolsillo-v2.5.0-release.apk",
+  "apkSizeBytes": 4650566,
+  "sha256": "1547838cd0a53f720ef96766b4c2be6ad8452e90dfaa0392f038b4eb2d29a1ef",
+  "publishedAt": "2026-12-30T06:03:29Z"
 }
