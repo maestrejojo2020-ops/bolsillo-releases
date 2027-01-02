@@ -1,11 +1,11 @@
 {
-  "versionCode": 22,
-  "versionName": "3.0.1",
-  "tagName": "v3.0.1",
-  "releaseNotes": "- Inicio: tasa 1 USD limpia, mes centrado en balance mensual, tarjetas de cuentas uniformes y punto verde junto a Binance.\n- Pulido visual general: barras de progreso sin punto final, meses cortos de 3 letras, tarjetas de paleta más amplias, filtros avanzados colapsables en Movimientos, filtros interactivos en Deudas y pestaña Fijos sin truncado.\n- Binance: contraste mejorado en encabezado y botones, formato limpio de cantidades e historial con nota de API colapsable.\n- Formulario de movimientos: estilo de vidrio unificado, categorías en 2/3 columnas sin cortes de palabra, selector acorde a la paleta y cuentas sin moneda duplicada.\n- Widget en pantalla de inicio: botones anclados en versión compacta, hasta 5 movimientos recientes con divisores sutiles en versión alta y texto compacto en modo bloqueado.",
-  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v3.0.1-release.apk",
-  "apkFileName": "bolsillo-v3.0.1-release.apk",
+  "versionCode": 23,
+  "versionName": "3.1.0",
+  "tagName": "v3.1.0",
+  "releaseNotes": "- Paletas con armonía áurea sobria (+34° / -21°), 12 colores de cuentas y categorías en ángulo dorado (137.508°), y calibrador WCAG AA (≥ 4.5:1) automático para temas personalizados.\n- Colores semánticos financieros adaptativos en claro/oscuro (Ingresos, Gastos, Transferencias, Alertas y Binance) cumpliendo WCAG AA.\n- Escala de opacidades Fibonacci (0.03–0.89) y coordenadas áureas (φ) en vidrio en capas, luz ambiental, radios (8/13/21/34 dp) y tipografía (11–34 sp), manteniendo la cuadrícula de 8pt en espaciados.",
+  "apkUrl": "https://raw.githubusercontent.com/maestrejojo2020-ops/bolsillo-releases/main/apks/bolsillo-v3.1.0-release.apk",
+  "apkFileName": "bolsillo-v3.1.0-release.apk",
   "apkSizeBytes": 4730271,
-  "sha256": "07d2b4bc5d0d2228e07320f00873a781ad81884f8d7ced2dddc9be365441062a",
-  "publishedAt": "2026-12-30T16:42:34Z"
+  "sha256": "e3986d91e3c9833dd5764bba2de2449b05efd38a26355b4e441aaae8707b31ab",
+  "publishedAt": "2027-01-02T04:39:53Z"
 }
